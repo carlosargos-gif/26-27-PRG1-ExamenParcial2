@@ -1,3 +1,6 @@
+
+import java.util.Scanner;
+
 public class Examen {
 
     public static void main(String[] args) {
@@ -32,36 +35,57 @@ public class Examen {
 
             System.out.println();
         }
-
         
-        Scanner sc = new Scanner(System.in);
+            Scanner sc = new Scanner(System.in);
 
-        char tecla = ' ';
+            char tecla = ' ';
 
-        do {
+            do {
 
-         System.out.print("Introduce una tecla: ");
+             System.out.print("Introduce una tecla: ");
             tecla = sc.next().toUpperCase().charAt(0);
 
-         if (tecla == 'W') {
-        if (filaCursor > 0) {
+             if (tecla == 'W') {
+          if (filaCursor > 0) {
             filaCursor--;
-        }
-            } else if (tecla == 'S') {
-        if (filaCursor < filas - 1) {
+          }
+              } else if (tecla == 'S') {
+          if (filaCursor < filas - 1) {
             filaCursor++;
-        }
+          }
              } else if (tecla == 'A') {
-        if (columnaCursor > 0) {
+         if (columnaCursor > 0) {
             columnaCursor--;
-        }
+          }
              } else if (tecla == 'D') {
-        if (columnaCursor < columnas - 1) {
+          if (columnaCursor < columnas - 1) {
             columnaCursor++;
+          }
         }
-    }
 
             } while (tecla != 'Q');
+
+        
+    int materialElegido = 0;
+
+
+
+        if (tecla == '0') {
+          materialElegido = 0;
+        } else if (tecla == '1') {
+    materialElegido = 1;
+        } else if (tecla == '2') {
+    materialElegido = 2;
+} else if (tecla == '3') {
+    materialElegido = 3;
+}
+
+System.out.println("Material seleccionado: "
+        + materiales[materialElegido]);
+
+
+        
+            
 
 
 
