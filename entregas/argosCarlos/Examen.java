@@ -73,16 +73,21 @@ public class Examen {
         if (tecla == '0') {
           materialElegido = 0;
         } else if (tecla == '1') {
-    materialElegido = 1;
+            materialElegido = 1;
         } else if (tecla == '2') {
-    materialElegido = 2;
-} else if (tecla == '3') {
-    materialElegido = 3;
-}
+         materialElegido = 2;
+            } else if (tecla == '3') {
+         materialElegido = 3;
+        }
 
-System.out.println("Material seleccionado: "
+        System.out.println("Material seleccionado: "
         + materiales[materialElegido]);
 
+
+        if (tecla == 'E') {
+         mundo[filaCursor][columnaCursor] =
+            mosaicos[materialElegido];
+        }
 
         
             
