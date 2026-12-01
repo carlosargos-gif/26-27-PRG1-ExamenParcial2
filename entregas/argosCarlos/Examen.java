@@ -28,10 +28,41 @@ public class Examen {
             System.out.print(mundo[i][j]);
             }
 
+        }
+
+            System.out.println();
+        }
+
+        
+        Scanner sc = new Scanner(System.in);
+
+        char tecla = ' ';
+
+        do {
+
+         System.out.print("Introduce una tecla: ");
+            tecla = sc.next().toUpperCase().charAt(0);
+
+         if (tecla == 'W') {
+        if (filaCursor > 0) {
+            filaCursor--;
+        }
+            } else if (tecla == 'S') {
+        if (filaCursor < filas - 1) {
+            filaCursor++;
+        }
+             } else if (tecla == 'A') {
+        if (columnaCursor > 0) {
+            columnaCursor--;
+        }
+             } else if (tecla == 'D') {
+        if (columnaCursor < columnas - 1) {
+            columnaCursor++;
+        }
     }
 
-    System.out.println();
-}
+            } while (tecla != 'Q');
+
 
 
     }
